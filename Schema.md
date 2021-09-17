@@ -20,6 +20,7 @@
 | title       | string   | not null, indexed              |
 | year        | integer  | not null, indexed              |
 | film_rating | string   | not null                       |
+| duration    | string   | not null                       |
 | director_id | integer  | not null, indexed, foreign key |
 | writer_id   | integer  | not null, indexed, foreign key |
 | actor_id    | integer  | not null, indexed, foreign key |
