@@ -3,27 +3,27 @@
   * `Splash`
 * `/login`
   * `SessionForm`
-*`/signup`
+* `/signup`
   * `SessionForm`
-*`/movies`
+* `/movies`
   * `MovieIndex`
-    *`MovieIndexContainer`
-*`/movies/:movieId`
+    * `MovieIndexContainer`
+* `/movies/:movieId`
   * `MovieShow`
-    *`MovieShowContainer
-*`/reviews`
+    * `MovieShowContainer`
+* `/reviews`
   * `MovieIndex`
-    *`MovieIndexContainer`
-*`/reviews/:reviewId`
+    * `MovieIndexContainer`
+* `/reviews/:reviewId`
   * `ReviewShow`
-    *`ReviewShowContainer`
-*`/reviews/:reviewId/edit`
+    * `ReviewShowContainer`
+* `/reviews/:reviewId/edit`
   * `ReviewEdit`
-    *`ReviewEditContainer`
-*`/reviews/:reviewId/create`
+    * `ReviewEditContainer`
+* `/reviews/:reviewId/create`
   * `ReviewCreate`
-    *`ReviewCreateContainer`
-*`/likes`
+    * `ReviewCreateContainer`
+* `/likes`
   * `LikeIndex`
 
 
