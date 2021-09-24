@@ -10,9 +10,9 @@
 ### `movies`
 * `GET /api/movies`
 ### `reviews`
-* `POST /api/movies/:movieId/reviews`
-* `DELETE /api/reviews/:movieId`
+* `POST /api/reviews`
+* `DELETE /api/reviews/:reviewId`
 ### `likes`
-* `POST /api/movies/:movieId/review`
-* `DELETE /api/movies/:movieId/review/:likeId`
-* `PATCH /api/movies/:movieId/review/:likeId`
+* `POST /api/likes`
+* `DELETE /api/likes/:likeId`
+* `PATCH /api/likes/:likeId`
